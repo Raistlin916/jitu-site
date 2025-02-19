@@ -6,12 +6,14 @@ import About from "../components/About";
 import Header from "../components/Header";
 const Home: React.FC = () => {
   return (
-    <div className="home">
+    <div className="bg-gray-100 pt-11">
       <Header />
       <Hero />
-      <Features />
-      <Products />
-      <About />
+      <div className="home">
+        <Features />
+        <Products />
+        <About />
+      </div>
     </div>
   );
 };

@@ -2,11 +2,11 @@ import React from "react";
 
 const Header: React.FC = () => {
   return (
-    <header className="fixed w-full bg-white shadow-md z-50">
+    <header className="fixed w-full bg-white shadow-md z-50 top-0">
       <nav className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="logo">
           <a href="/" className="text-2xl font-bold text-blue-600">
-            金融投资
+            好借宝金融
           </a>
         </div>
 
