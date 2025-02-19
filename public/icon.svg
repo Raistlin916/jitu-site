@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 主背景圆形 -->
+  <circle cx="16" cy="16" r="15" fill="#2563EB"/>
+  
+  <!-- 货币符号和向上箭头的组合 -->
+  <path d="M16 6L22 12H17V20H15V12H10L16 6Z" fill="white"/>
+  <path d="M13 22H19C19.5523 22 20 22.4477 20 23C20 23.5523 19.5523 24 19 24H13C12.4477 24 12 23.5523 12 23C12 22.4477 12.4477 22 13 22Z" fill="white"/>
+</svg>
