@@ -64,7 +64,7 @@ const About: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-12 text-center">
+        <div className="mt-12 text-center" id="contact">
           <h3 className="text-2xl font-semibold text-gray-900 mb-4">
             联系我们
           </h3>
