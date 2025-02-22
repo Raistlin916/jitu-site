@@ -5,7 +5,7 @@ const useName = () => {
   const [name, setName] = useState("");
 
   useEffect(() => {
-    fetch("//zhudai.zhibook.cn/index/getzName")
+    fetch("/index/getzName")
       .then((res) => res.json())
       .then((data) => {
         setName(data.name);
