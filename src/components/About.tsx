@@ -84,17 +84,6 @@ const About: React.FC = () => {
             </p>
           </div>
         </div>
-
-        {/* 添加备案信息 */}
-        <div className="mt-12 text-center text-gray-500 text-sm">
-          <p>Copyright © Zhishu All Rights Reserved</p>
-          <a 
-            href="javascript:;" 
-            className="hover:text-gray-700"
-          >
-            浙ICP备20008266号-1
-          </a>
-        </div>
       </div>
     </section>
   );
