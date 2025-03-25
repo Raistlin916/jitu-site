@@ -2,8 +2,10 @@ import React from "react";
 import { MdVerified } from "react-icons/md";
 import { BsLightningChargeFill } from "react-icons/bs";
 import { RiShieldCheckFill } from "react-icons/ri";
+import NameService from "./NameService";
 
 const About: React.FC = () => {
+  const { mobile } = NameService.useContainer();
   return (
     <section className="relative py-16" id="about">
       {/* 背景图片层 */}
@@ -65,24 +67,28 @@ const About: React.FC = () => {
         </div>
 
         <div className="mt-12 text-center" id="contact">
-          <h3 className="text-2xl font-semibold text-gray-900 mb-4">
-            联系我们
-          </h3>
-          <div className="space-y-2">
-            <p className="text-gray-600">
-              <span className="font-medium">客服热线：</span>
-              <a
-                href="tel:18167158602"
-                className="text-blue-600 hover:text-blue-800"
-              >
-                181-6715-8602
-              </a>
-            </p>
-            <p className="text-gray-600">
-              <span className="font-medium">工作时间：</span>
-              周一至周五 9:00-18:00
-            </p>
-          </div>
+          {mobile && (
+            <>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+                联系我们
+              </h3>
+              <div className="space-y-2">
+                <p className="text-gray-600">
+                  <span className="font-medium">客服热线：</span>
+                  <a
+                    href={`tel:${mobile}`}
+                    className="text-blue-600 hover:text-blue-800"
+                  >
+                    {mobile}
+                  </a>
+                </p>
+              </div>
+            </>
+          )}
+          <p className="text-gray-600">
+            <span className="font-medium">工作时间：</span>
+            周一至周五 9:00-18:00
+          </p>
         </div>
       </div>
     </section>
