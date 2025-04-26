@@ -24,7 +24,7 @@ const Header: React.FC = () => {
             className="text-2xl font-bold text-blue-600"
             onClick={(e) => handleScroll(e, "home")}
           >
-            {name}金融
+            {name}
           </a>
         </div>
 

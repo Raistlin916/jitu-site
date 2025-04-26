@@ -16,23 +16,23 @@ interface ProductItem {
 const productList: ProductItem[] = [
   {
     id: 1,
-    title: "个人信用评估",
-    description: "基于多维度数据分析的个人信用评估服务，助您了解个人信用状况",
-    features: ["全方位信用画像", "专业信用建议", "信用改善方案"],
+    title: "技术开发服务",
+    description: "基于先进技术的软件开发服务，助您实现数字化转型",
+    features: ["定制化开发", "技术架构设计", "系统集成方案"],
     icon: <CreditAnalysisIcon className="w-12 h-12 text-blue-600" />,
   },
   {
     id: 2,
-    title: "理财规划顾问",
-    description: "专业的理财规划建议，为您制定个性化的财务目标",
-    features: ["个性化理财方案", "投资组合分析", "风险评估报告"],
+    title: "技术咨询服务",
+    description: "专业的技术咨询建议，为您制定合理的技术方案",
+    features: ["技术方案设计", "系统架构分析", "技术风险评估"],
     icon: <FinancialAdvisorIcon className="w-12 h-12 text-blue-600" />,
   },
   {
     id: 3,
-    title: "财务健康管理",
-    description: "帮助您实现收支平衡，建立良好的财务习惯",
-    features: ["支出分析", "预算管理", "储蓄计划"],
+    title: "技术支持服务",
+    description: "帮助您解决技术难题，提供持续的技术支持",
+    features: ["问题诊断", "性能优化", "系统维护"],
     icon: <FinanceManagementIcon className="w-12 h-12 text-blue-600" />,
   },
 ];
@@ -45,7 +45,7 @@ const Products: React.FC = () => {
           我们的服务
         </h2>
         <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
-          为您提供专业的金融服务解决方案，助力实现财务自由
+          为您提供专业的技术服务解决方案，助力企业数字化转型
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -24,7 +24,7 @@ const About: React.FC = () => {
             关于我们
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            致力于为用户提供专业的金融服务解决方案
+            致力于为用户提供专业的技术服务解决方案
           </p>
         </div>
 
@@ -37,7 +37,7 @@ const About: React.FC = () => {
               专业服务
             </h3>
             <p className="text-gray-600 leading-relaxed">
-              提供专业的金融咨询和服务支持，确保每位用户获得最佳体验。
+              提供专业的技术咨询和服务支持，确保每位用户获得最佳体验。
             </p>
           </div>
 
