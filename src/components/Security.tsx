@@ -33,7 +33,7 @@ const Security: React.FC = () => {
         className="mb-8 bg-cover bg-center bg-no-repeat"
         style={{
           height: 400,
-          backgroundImage: `url('https://cdn199.fanstudy.net/file/resource/5d3fad531dd3ceed47b48db21b213987/67b6022e9626d.png')`,
+          backgroundImage: `url('/Public/Zhudai/global.png')`,
         }}
       />
       <div className="container mx-auto px-4">

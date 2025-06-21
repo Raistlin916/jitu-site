@@ -9,7 +9,7 @@ const Hero: React.FC = () => {
       className="relative w-full bg-black min-h-[600px] bg-cover bg-center"
       style={{
         backgroundImage:
-          "url('https://cdn199.fanstudy.net/file/resource/2a5e0beeb4c0df6a352bbb707cc11bad/67b5efe940529.png')",
+          "url('/Public/Zhudai/computer.png')",
       }}
     >
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black/50 z-10" />

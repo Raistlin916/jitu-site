@@ -13,7 +13,7 @@ const About: React.FC = () => {
         className="mb-8 bg-cover bg-center bg-no-repeat"
         style={{
           height: 400,
-          backgroundImage: `url('https://cdn199.fanstudy.net/file/resource/2a5e0beeb4c0df6a352bbb707cc11bad/67b5ff32b6859.png')`,
+          backgroundImage: `url('/Public/Zhudai/page.png')`,
         }}
       />
 
