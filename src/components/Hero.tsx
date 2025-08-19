@@ -1,36 +1,68 @@
 import React from "react";
+import { RiArrowRightUpLine } from "react-icons/ri";
 import NameService from "./NameService";
 
 const Hero: React.FC = () => {
   const { name } = NameService.useContainer();
 
   return (
-    <section
-      className="relative w-full bg-black min-h-[600px] bg-cover bg-center"
-      style={{
-        backgroundImage:
-          "url('/Public/Zhudai/computer.png')",
-      }}
-    >
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black/50 z-10" />
-
-      <div className="relative z-20 container mx-auto px-4 py-24 md:py-32">
-        <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">
-            {name}智能科技服务平台
-          </h1>
-          <p className="text-lg md:text-xl mb-8 text-gray-200">
-            依托先进技术，提供专业的技术服务
-          </p>
-          <p className="text-base md:text-lg mb-8 text-gray-300">
-            运用人工智能和大数据技术，为您提供专业的技术开发、技术咨询和技术服务。
-            我们致力于打造透明、高效的技术服务生态系统，让每个企业都能享受优质的技术支持。
-          </p>
-          <div className="text-sm md:text-base text-gray-400">
-            <p>专业团队 · 快速响应 · 安全可靠 · 优质服务</p>
-            <p className="mt-2">
-              已服务超过100万用户 · 获得国家级科技创新奖
+    <section id="home" className="relative w-full overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-b from-white via-sky-50 to-cyan-50" />
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+          <div>
+            <span className="inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-medium text-sky-700 ring-1 ring-inset ring-sky-200">Fintech Platform</span>
+            <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-gray-900">
+              {name} · 数智化金融技术与服务
+            </h1>
+            <p className="mt-4 text-gray-600 text-lg leading-relaxed">
+              面向金融与企业级场景，提供工程化、合规化、可扩展的数智服务体系。
             </p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  const el = document.getElementById("contact");
+                  el?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="inline-flex items-center rounded-full bg-gray-900 px-5 py-3 text-sm font-medium text-white shadow-sm hover:bg-gray-800"
+              >
+                立即咨询
+                <RiArrowRightUpLine className="ml-1 h-5 w-5" />
+              </a>
+              <a
+                href="#products"
+                onClick={(e) => {
+                  e.preventDefault();
+                  const el = document.getElementById("products");
+                  el?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="inline-flex items-center rounded-full bg-white px-5 py-3 text-sm font-medium text-gray-900 ring-1 ring-inset ring-gray-200 hover:bg-gray-50"
+              >
+                浏览服务
+              </a>
+            </div>
+            <div className="mt-8 flex flex-wrap items-center gap-2 text-xs text-gray-500">
+              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">合规治理</span>
+              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">安全加固</span>
+              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">敏捷交付</span>
+              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">持续运营</span>
+            </div>
+          </div>
+          <div className="relative">
+            <div className="absolute -inset-10 bg-gradient-to-tr from-sky-200 via-cyan-200 to-indigo-200 opacity-60 blur-2xl rounded-3xl" />
+            <div className="relative h-72 md:h-96 rounded-3xl bg-white ring-1 ring-gray-100 p-6 flex items-center justify-center">
+              <div className="grid grid-cols-3 gap-4 w-full h-full">
+                <div className="rounded-2xl bg-sky-50 ring-1 ring-inset ring-sky-100" />
+                <div className="rounded-2xl bg-cyan-50 ring-1 ring-inset ring-cyan-100" />
+                <div className="rounded-2xl bg-indigo-50 ring-1 ring-inset ring-indigo-100" />
+                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100" />
+                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100" />
+                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100" />
+                <div className="col-span-3 rounded-2xl bg-gradient-to-r from-sky-100 to-cyan-100 ring-1 ring-inset ring-sky-200" />
+              </div>
+            </div>
           </div>
         </div>
       </div>

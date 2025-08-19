@@ -6,19 +6,22 @@ import Hero from "../components/Hero";
 import NameService from "../components/NameService";
 import Products from "../components/Products";
 import Security from "../components/Security";
+import Footer from "../components/Footer";
 
 const Home: React.FC = () => {
   return (
     <NameService.Provider>
-      <div className="bg-gray-100 pt-11">
+      <div className="bg-gray-50 pt-16">
         <Header />
+        {/* 新结构顺序：首页简介 → 关于我们 → 安全合规 → 服务与产品 → 能力亮点 → 页脚 */}
         <Hero />
-        <div className="home">
-          <Features />
-          <Products />
-          <Security />
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <About />
+          <Security />
+          <Products />
+          <Features />
         </div>
+        <Footer />
       </div>
     </NameService.Provider>
   );
