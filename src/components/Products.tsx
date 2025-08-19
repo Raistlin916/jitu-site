@@ -3,7 +3,7 @@ import {
   CreditAnalysisIcon,
   FinancialAdvisorIcon,
   FinanceManagementIcon,
-} from "./icons/FinanceIcons";
+} from "./svg";
 
 interface ProductItem {
   id: number;

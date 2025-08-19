@@ -1,6 +1,11 @@
 import React from "react";
 import { RiArrowRightUpLine } from "react-icons/ri";
 import NameService from "./NameService";
+import {
+  CreditAnalysisIcon,
+  FinanceManagementIcon,
+  FinancialAdvisorIcon,
+} from "./svg";
 
 const Hero: React.FC = () => {
   const { name } = NameService.useContainer();
@@ -54,12 +59,33 @@ const Hero: React.FC = () => {
             <div className="absolute -inset-10 bg-gradient-to-tr from-sky-200 via-cyan-200 to-indigo-200 opacity-60 blur-2xl rounded-3xl" />
             <div className="relative h-72 md:h-96 rounded-3xl bg-white ring-1 ring-gray-100 p-6 flex items-center justify-center">
               <div className="grid grid-cols-3 gap-4 w-full h-full">
-                <div className="rounded-2xl bg-sky-50 ring-1 ring-inset ring-sky-100" />
-                <div className="rounded-2xl bg-cyan-50 ring-1 ring-inset ring-cyan-100" />
-                <div className="rounded-2xl bg-indigo-50 ring-1 ring-inset ring-indigo-100" />
-                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100" />
-                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100" />
-                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100" />
+                <div className="rounded-2xl bg-sky-50 ring-1 ring-inset ring-sky-100 flex flex-col items-center justify-center text-center p-4">
+                  <FinanceManagementIcon className="w-12 h-12 text-sky-600" />
+                  <div className="mt-2 text-sm font-semibold text-gray-800">资金管理</div>
+                  <div className="mt-1 text-xs text-gray-600">现金流、预算与报表一体化</div>
+                </div>
+                <div className="rounded-2xl bg-cyan-50 ring-1 ring-inset ring-cyan-100 flex flex-col items-center justify-center text-center p-4">
+                  <CreditAnalysisIcon className="w-12 h-12 text-cyan-600" />
+                  <div className="mt-2 text-sm font-semibold text-gray-800">信用分析</div>
+                  <div className="mt-1 text-xs text-gray-600">多维数据画像与风险评估</div>
+                </div>
+                <div className="rounded-2xl bg-indigo-50 ring-1 ring-inset ring-indigo-100 flex flex-col items-center justify-center text-center p-4">
+                  <FinancialAdvisorIcon className="w-12 h-12 text-indigo-600" />
+                  <div className="mt-2 text-sm font-semibold text-gray-800">智能顾问</div>
+                  <div className="mt-1 text-xs text-gray-600">个性化策略与投研洞察</div>
+                </div>
+                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100 p-4 flex flex-col items-center justify-center text-center">
+                  <div className="text-sm font-semibold text-gray-800">合规风控</div>
+                  <div className="mt-1 text-xs text-gray-600">全流程审计与策略引擎</div>
+                </div>
+                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100 p-4 flex flex-col items-center justify-center text-center">
+                  <div className="text-sm font-semibold text-gray-800">数据安全</div>
+                  <div className="mt-1 text-xs text-gray-600">加密存储与最小权限</div>
+                </div>
+                <div className="rounded-2xl bg-white ring-1 ring-inset ring-gray-100 p-4 flex flex-col items-center justify-center text-center">
+                  <div className="text-sm font-semibold text-gray-800">高可用架构</div>
+                  <div className="mt-1 text-xs text-gray-600">多云容灾与弹性伸缩</div>
+                </div>
                 <div className="col-span-3 rounded-2xl bg-gradient-to-r from-sky-100 to-cyan-100 ring-1 ring-inset ring-sky-200" />
               </div>
             </div>
