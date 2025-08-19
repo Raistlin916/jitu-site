@@ -39,16 +39,16 @@ const productList: ProductItem[] = [
 
 const Products: React.FC = () => {
   return (
-    <section className="py-24" id="products">
+    <section className="section-spacing" id="products">
       <div className="text-center mb-12">
-        <span className="inline-flex items-center rounded-full bg-cyan-100 px-3 py-1 text-xs font-medium text-cyan-700 ring-1 ring-inset ring-cyan-200">Services</span>
+        <span className="badge-cyan">Services</span>
         <h2 className="mt-4 text-3xl font-extrabold text-gray-900">服务与产品</h2>
         <p className="mt-2 text-gray-500">以结果为导向，面向价值交付的工程化服务。</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {productList.map((product) => (
-          <article key={product.id} className="group relative overflow-hidden rounded-2xl bg-white ring-1 ring-gray-100 shadow-sm hover:shadow-md">
+          <article key={product.id} className="group relative overflow-hidden card-2xl hover:shadow-md">
             <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-sky-400 to-cyan-400" />
             <div className="p-8">
               <div className="flex items-center gap-3 mb-4">

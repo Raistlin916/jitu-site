@@ -15,7 +15,7 @@ const Home: React.FC = () => {
         <Header />
         {/* 新结构顺序：首页简介 → 关于我们 → 安全合规 → 服务与产品 → 能力亮点 → 页脚 */}
         <Hero />
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="container-app">
           <About />
           <Security />
           <Products />

@@ -7,11 +7,11 @@ import NameService from "./NameService";
 const About: React.FC = () => {
   const { mobile } = NameService.useContainer();
   return (
-    <section className="relative py-24 bg-white" id="about">
+    <section className="relative section-spacing bg-white" id="about">
       <div className="absolute inset-x-0 -top-20 h-40 bg-gradient-to-b from-sky-50 to-transparent" />
       <div className="relative z-10">
         <div className="text-center mb-12">
-          <span className="inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-medium text-sky-700 ring-1 ring-inset ring-sky-200">About</span>
+          <span className="badge-sky">About</span>
           <h2 className="mt-4 text-3xl font-extrabold text-gray-900">我们是谁</h2>
           <p className="mt-2 text-gray-600 max-w-2xl mx-auto">专注于数智化金融技术服务，以工程实践驱动长期业务价值。</p>
         </div>

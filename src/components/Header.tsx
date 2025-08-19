@@ -18,7 +18,7 @@ const Header: React.FC = () => {
   return (
     <header className="fixed top-0 z-50 w-full bg-white/90 backdrop-blur border-b border-transparent">
       <div className="pointer-events-none absolute inset-x-0 bottom-[-1px] h-px bg-gradient-to-r from-transparent via-violet-300/70 to-transparent" />
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <nav className="container-app py-3 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <a
             href="#home"
@@ -32,7 +32,7 @@ const Header: React.FC = () => {
           <li>
             <a
               href="#home"
-              className="text-gray-700 hover:text-violet-700"
+              className="link-muted"
               onClick={(e) => handleScroll(e, "home")}
             >
               首页
@@ -41,7 +41,7 @@ const Header: React.FC = () => {
           <li>
             <a
               href="#about"
-              className="text-gray-700 hover:text-violet-700"
+              className="link-muted"
               onClick={(e) => handleScroll(e, "about")}
             >
               关于
@@ -50,7 +50,7 @@ const Header: React.FC = () => {
           <li>
             <a
               href="#security"
-              className="text-gray-700 hover:text-violet-700"
+              className="link-muted"
               onClick={(e) => handleScroll(e, "security")}
             >
               安全
@@ -59,7 +59,7 @@ const Header: React.FC = () => {
           <li>
             <a
               href="#products"
-              className="text-gray-700 hover:text-violet-700"
+              className="link-muted"
               onClick={(e) => handleScroll(e, "products")}
             >
               服务与产品
@@ -68,7 +68,7 @@ const Header: React.FC = () => {
           <li>
             <a
               href="#features"
-              className="text-gray-700 hover:text-violet-700"
+              className="link-muted"
               onClick={(e) => handleScroll(e, "features")}
             >
               能力亮点
@@ -78,7 +78,7 @@ const Header: React.FC = () => {
         <div className="hidden md:block">
           <a
             href="#contact"
-            className="inline-flex items-center rounded-full bg-violet-600 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-violet-700"
+            className="btn-violet"
             onClick={(e) => handleScroll(e, "contact")}
           >
             立即咨询

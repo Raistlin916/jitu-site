@@ -8,10 +8,10 @@ const Hero: React.FC = () => {
   return (
     <section id="home" className="relative w-full overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-white via-sky-50 to-cyan-50" />
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div className="relative z-10 container-app py-16 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
           <div>
-            <span className="inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-medium text-sky-700 ring-1 ring-inset ring-sky-200">Fintech Platform</span>
+            <span className="badge-sky">Fintech Platform</span>
             <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-gray-900">
               {name} · 数智化金融技术与服务
             </h1>
@@ -26,7 +26,7 @@ const Hero: React.FC = () => {
                   const el = document.getElementById("contact");
                   el?.scrollIntoView({ behavior: "smooth", block: "start" });
                 }}
-                className="inline-flex items-center rounded-full bg-gray-900 px-5 py-3 text-sm font-medium text-white shadow-sm hover:bg-gray-800"
+                className="btn-dark"
               >
                 立即咨询
                 <RiArrowRightUpLine className="ml-1 h-5 w-5" />
@@ -38,16 +38,16 @@ const Hero: React.FC = () => {
                   const el = document.getElementById("products");
                   el?.scrollIntoView({ behavior: "smooth", block: "start" });
                 }}
-                className="inline-flex items-center rounded-full bg-white px-5 py-3 text-sm font-medium text-gray-900 ring-1 ring-inset ring-gray-200 hover:bg-gray-50"
+                className="btn-outline"
               >
                 浏览服务
               </a>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-2 text-xs text-gray-500">
-              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">合规治理</span>
-              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">安全加固</span>
-              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">敏捷交付</span>
-              <span className="rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200">持续运营</span>
+              <span className="chip-white">合规治理</span>
+              <span className="chip-white">安全加固</span>
+              <span className="chip-white">敏捷交付</span>
+              <span className="chip-white">持续运营</span>
             </div>
           </div>
           <div className="relative">

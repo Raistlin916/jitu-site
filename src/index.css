@@ -39,3 +39,46 @@ body {
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
+
+/* Tailwind component shortcuts */
+@layer components {
+  .container-app {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-spacing {
+    @apply py-24;
+  }
+
+  .badge-sky {
+    @apply inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-medium text-sky-700 ring-1 ring-inset ring-sky-200;
+  }
+
+  .badge-cyan {
+    @apply inline-flex items-center rounded-full bg-cyan-100 px-3 py-1 text-xs font-medium text-cyan-700 ring-1 ring-inset ring-cyan-200;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center rounded-full bg-gray-900 px-5 py-3 text-sm font-medium text-white shadow-sm hover:bg-gray-800;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center rounded-full bg-white px-5 py-3 text-sm font-medium text-gray-900 ring-1 ring-inset ring-gray-200 hover:bg-gray-50;
+  }
+
+  .btn-violet {
+    @apply inline-flex items-center rounded-full bg-violet-600 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-violet-700;
+  }
+
+  .card-2xl {
+    @apply rounded-2xl bg-white ring-1 ring-gray-100 shadow-sm;
+  }
+
+  .chip-white {
+    @apply rounded-full bg-white px-3 py-1 ring-1 ring-inset ring-gray-200;
+  }
+
+  .link-muted {
+    @apply text-gray-700 hover:text-violet-700;
+  }
+}

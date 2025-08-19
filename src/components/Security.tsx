@@ -24,17 +24,17 @@ const Security: React.FC = () => {
   ];
 
   return (
-    <section className="py-24 bg-gray-50" id="security">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="section-spacing bg-gray-50" id="security">
+      <div className="container-app">
         <div className="max-w-3xl mx-auto text-center">
-          <span className="inline-flex items-center rounded-full bg-cyan-100 px-3 py-1 text-xs font-medium text-cyan-700 ring-1 ring-inset ring-cyan-200">Security</span>
+          <span className="badge-cyan">Security</span>
           <h2 className="mt-4 text-3xl font-extrabold text-gray-900">安全与合规保障</h2>
           <p className="mt-2 text-gray-500">多维度防护体系覆盖数据全生命周期，守护企业与用户权益。</p>
         </div>
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
           {securityFeatures.map((feature, index) => (
-            <div key={index} className="rounded-2xl bg-white ring-1 ring-gray-100 shadow-sm hover:shadow-md transition-all">
+            <div key={index} className="card-2xl hover:shadow-md transition-all">
               <div className={`${feature.bgColor} rounded-t-2xl p-6 flex items-center justify-center`}>{feature.icon}</div>
               <div className="p-6">
                 <h3 className="text-lg font-semibold mb-1 text-gray-900">{feature.title}</h3>

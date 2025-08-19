@@ -30,11 +30,11 @@ const features = [
 
 const Features: React.FC = () => {
   return (
-    <section className="relative py-24" id="features">
+    <section className="relative section-spacing" id="features">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-sky-50 via-white to-white" />
       <div className="relative">
         <div className="text-center mb-14">
-          <span className="inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-medium text-sky-700 ring-1 ring-inset ring-sky-200">Highlights</span>
+          <span className="badge-sky">Highlights</span>
           <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">核心能力亮点</h2>
           <p className="mt-3 text-gray-500">强调价值、速度与质量，以工程化方法达成业务目标。</p>
         </div>
@@ -53,7 +53,7 @@ const Features: React.FC = () => {
                   </div>
                   <p className="mt-3 text-gray-600 leading-relaxed">{f.desc}</p>
                 </div>
-                <div className="rounded-2xl bg-white p-6 ring-1 ring-gray-100 shadow-sm">
+                <div className="card-2xl p-6">
                   <div className="h-28 rounded-xl bg-gradient-to-r from-sky-50 to-cyan-50 ring-1 ring-inset ring-sky-100" />
                 </div>
               </li>
